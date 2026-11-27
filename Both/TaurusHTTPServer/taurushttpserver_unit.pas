@@ -31,6 +31,7 @@ begin
   inherited Create;
   FHTTP := TIdHTTPServer.Create(nil);
   FIO := TTaurusTLSServerIOHandler.Create(nil);
+  FIO.AutoLoad := True;
   FIO.DefaultCert.PublicKey := 'domain.crt';
   FIO.DefaultCert.PrivateKey := 'domain.key';
   FHTTP.IOHandler := FIO;
