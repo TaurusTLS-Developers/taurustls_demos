@@ -810,10 +810,7 @@ end;
 
 procedure TFTPServerApp.ftpsrvOnHostCheck(ASender: TIdFTPServerContext;
   const AHost: String; var VAccepted: Boolean);
-var
-  LAccess: IInterface;
 begin
-  LAccess := BeginFileAccess(ASender);
   VAccepted := AHost = GStack.HostName;
   if not VAccepted then
   begin
