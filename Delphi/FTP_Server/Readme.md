@@ -14,26 +14,26 @@ Boolean settings use `1` to enable and `0` to disable, as written by Delphi's `T
 
 | Key | Default | Behavior |
 | --- | --- | --- |
-| `Require_TLS` | `1` | Requires TLS negotiation before login on port 21. With `0`, port 21 accepts both plaintext FTP and explicit FTPS. |
-| `ImplicitSSL` | `1` | Enables the implicit FTPS listener on port 990. |
-| `Require_Client_Certificate` | `0` | Requires a trusted client certificate during the TLS handshake on either listener. The demo sets the verification depth to 3 when enabled. FTP login still applies. |
-| `Permit_CCC_Clear_Command_Connection_In_TLS_FTP` | `0` | Allows an authenticated client to use `CCC` to return the TLS-protected control connection to plaintext. |
-| `Allow_Anonymous_FTP` | `0` | Allows read-only login using Indy's anonymous account names `anonymous`, `ftp`, and `guest`. Use a nonempty email-style password. |
-| `Anonymous_Root_Directory` | Empty | Sets the anonymous FTP root. See the values below. This setting applies when anonymous FTP is enabled. |
-| `Password_Attempts` | `3` | Disconnects a client after this many failed password attempts on the control connection. Set `0` to disable this limit. |
-| `Delay_On_Failed_Password_Attempt` | `3000` | Delay in milliseconds before Indy replies to a failed anonymous password attempt. The demo's Windows-account login path does not apply this delay. Set `0` for no delay. |
-| `PASV_Bound_Port_Minimum` | `0` | Lower bound for passive data ports. Set both bounds to `0` for OS-assigned ports, or set both to nonzero ports with the minimum strictly below the maximum. |
-| `PASV_Bound_Port_Maximum` | `0` | Upper bound for passive data ports. Applies to both `PASV` and `EPSV`. |
-| `No_PORT_Requests_To_Ports_In_Reserved_Range` | `1` | Rejects active-mode data requests to destination ports 1 through 1024. |
-| `Do_Not_Accept_PORT_Transfers` | `0` | Blocks active-mode transfer requests via `PORT` and `EPRT`. Passive transfers are available. |
-| `Reqiore_PORT_Connection_From_Same_IP_Address` | `1` | Requires the active-mode destination IP to match the control connection client's IP. Use the spelling `Reqiore` exactly as shown. |
-| `Require_PASV_Connection_From_Same_IP_Address` | `1` | Requires the client opening a passive data connection to have the same IP as the control connection client. |
-| `Disable_SYST_Command` | `0` | Disables the FTP `SYST` command, which reports the server's system type. |
-| `Disable_STAT_Command` | `0` | Disables the FTP `STAT` command, which reports status and can return a directory listing on the control connection. |
-| `Allow_Compression` | `1` | Makes zlib compression available for clients that request `MODE Z`. |
-| `Allow_File_Checksums` | `1` | Makes Indy's supported file checksum commands available. The algorithms offered depend on the Indy build and its crypto settings. |
-| `SupportXAUTH` | `0` | Enables Indy's legacy `XAUT` greeting advertisement where supported. TLS settings still govern connection security. |
-| `Unix_Emulation` | `1` | Uses Unix-style `LIST` output and the Unix system type. Set `0` for DOS-style listings and system type. |
+| `Require_TLS`                                    | `1`     | Requires TLS negotiation before login on port 21. With `0`, port 21 accepts both plaintext FTP and explicit FTPS.                                                        |
+| `ImplicitSSL`                                    | `1`     | Enables the implicit FTPS listener on port 990.                                                                                                                          |
+| `Require_Client_Certificate`                     | `0`     | Requires a trusted client certificate during the TLS handshake on either listener. The demo sets the verification depth to 3 when enabled. FTP login still applies.      |
+| `Permit_CCC_Clear_Command_Connection_In_TLS_FTP` | `0`     | Allows an authenticated client to use `CCC` to return the TLS-protected control connection to plaintext.                                                                 |
+| `Allow_Anonymous_FTP`                            | `0`     | Allows read-only login using Indy's anonymous account names `anonymous`, `ftp`, and `guest`. Use a nonempty email-style password.                                        |
+| `Anonymous_Root_Directory`                       | Empty   | Sets the anonymous FTP root. See the values below. This setting applies when anonymous FTP is enabled.                                                                   |
+| `Password_Attempts`                              | `3`     | Disconnects a client after this many failed password attempts on the control connection. Set `0` to disable this limit.                                                  |
+| `Delay_On_Failed_Password_Attempt`               | `3000`  | Delay in milliseconds before Indy replies to a failed anonymous password attempt. The demo's Windows-account login path does not apply this delay. Set `0` for no delay. |
+| `PASV_Bound_Port_Minimum`                        | `0`     | Lower bound for passive data ports. Set both bounds to `0` for OS-assigned ports, or set both to nonzero ports with the minimum strictly below the maximum.              |
+| `PASV_Bound_Port_Maximum`                        | `0`     | Upper bound for passive data ports. Applies to both `PASV` and `EPSV`.                                                                                                   |
+| `No_PORT_Requests_To_Ports_In_Reserved_Range`    | `1`     | Rejects active-mode data requests to destination ports 1 through 1024.                                                                                                   |
+| `Do_Not_Accept_PORT_Transfers`                   | `0`     | Blocks active-mode transfer requests via `PORT` and `EPRT`. Passive transfers are available.                                                                             |
+| `Require_PORT_Connection_From_Same_IP_Address`   | `1`     | Requires the active-mode destination IP to match the control connection client's IP.                                                                                     |
+| `Require_PASV_Connection_From_Same_IP_Address`   | `1`     | Requires the client opening a passive data connection to have the same IP as the control connection client.                                                              |
+| `Disable_SYST_Command`                           | `0`     | Disables the FTP `SYST` command, which reports the server's system type.                                                                                                 |
+| `Disable_STAT_Command`                           | `0`     | Disables the FTP `STAT` command, which reports status and can return a directory listing on the control connection.                                                      |
+| `Allow_Compression`                              | `1`     | Makes zlib compression available for clients that request `MODE Z`.                                                                                                      |
+| `Allow_File_Checksums`                           | `1`     | Makes Indy's supported file checksum commands available. The algorithms offered depend on the Indy build and its crypto settings.                                        |
+| `SupportXAUTH`                                   | `0`     | Enables Indy's legacy `XAUT` greeting advertisement where supported. TLS settings still govern connection security.                                                      |
+| `Unix_Emulation`                                 | `1`     | Uses Unix-style `LIST` output and the Unix system type. Set `0` for DOS-style listings and system type.                                                                  |
 
 #### Anonymous root values
 

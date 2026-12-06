@@ -437,7 +437,7 @@ begin
   Result.FTPSecurityOptions.DisableSTATCommand :=
     AIni.ReadBool('Server', 'Disable_STAT_Command', DEF_FTP_DISABLE_STAT);
   Result.FTPSecurityOptions.RequirePORTFromSameIP :=
-    AIni.ReadBool('Server', 'Reqiore_PORT_Connection_From_Same_IP_Address',
+    AIni.ReadBool('Server', 'Require_PORT_Connection_From_Same_IP_Address',
     DEF_FTP_PORT_SAME_IP);
   Result.FTPSecurityOptions.RequirePASVFromSameIP :=
     AIni.ReadBool('Server', 'Require_PASV_Connection_From_Same_IP_Address',
@@ -592,7 +592,7 @@ begin
         DEF_FTP_BLOCK_ALL_PORTS);
       LIni.WriteBool('Server', 'Disable_SYST_Command', DEF_FTP_DISABLE_SYST);
       LIni.WriteBool('Server', 'Disable_STAT_Command', DEF_FTP_DISABLE_STAT);
-      LIni.WriteBool('Server', 'Reqiore_PORT_Connection_From_Same_IP_Address',
+      LIni.WriteBool('Server', 'Require_PORT_Connection_From_Same_IP_Address',
         DEF_FTP_PORT_SAME_IP);
       LIni.WriteBool('Server', 'Require_PASV_Connection_From_Same_IP_Address',
         DEF_FTP_PASV_SAME_IP);
