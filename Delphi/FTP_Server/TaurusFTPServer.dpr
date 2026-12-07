@@ -811,7 +811,11 @@ end;
 procedure TFTPServerApp.ftpsrvOnHostCheck(ASender: TIdFTPServerContext;
   const AHost: String; var VAccepted: Boolean);
 begin
-  VAccepted := AHost = GStack.HostName;
+  VAccepted := UpperCase(AHost) = UpperCase(GStack.HostName);
+  if not VAccepted then
+  begin
+    VAccepted := Uppercase(AHost) = 'LOCALHOST';
+  end;
   if not VAccepted then
   begin
     VAccepted := GStack.LocalAddresses.IndexOf(AHost) > -1;
